@@ -1,0 +1,17 @@
+{
+  "name": "gamehub",
+  "version": "1.0.0",
+  "description": "A fun game platform disguised as an educational website",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Static site - no build needed'",
+    "lint": "echo 'No linter configured yet'"
+  },
+  "keywords": ["games", "educational", "quiz"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.12"
+  }
+}

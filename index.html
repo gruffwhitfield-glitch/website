@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameHub - Fun Learning Games</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Vercel Speed Insights -->
+    <script type="module">
+        import { injectSpeedInsights } from '/node_modules/@vercel/speed-insights/dist/index.mjs';
+        injectSpeedInsights();
+    </script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎮 GameHub</h1>
+            <p class="tagline">Learn while you play!</p>
+        </header>
+
+        <div class="games-grid">
+            <!-- Quick Quiz -->
+            <div class="game-card">
+                <div class="game-icon">📝</div>
+                <h2>Quick Quiz</h2>
+                <p>Test your knowledge with fun trivia questions!</p>
+                <button onclick="startQuiz()" class="play-btn">Play Now</button>
+            </div>
+
+            <!-- Memory Match -->
+            <div class="game-card">
+                <div class="game-icon">🧠</div>
+                <h2>Memory Match</h2>
+                <p>Find matching pairs and test your memory!</p>
+                <button onclick="startMemory()" class="play-btn">Play Now</button>
+            </div>
+
+            <!-- Speed Clicker -->
+            <div class="game-card">
+                <div class="game-icon">⚡</div>
+                <h2>Speed Clicker</h2>
+                <p>Click as fast as you can in 10 seconds!</p>
+                <button onclick="startClicker()" class="play-btn">Play Now</button>
+            </div>
+
+            <!-- Number Guess -->
+            <div class="game-card">
+                <div class="game-icon">🎯</div>
+                <h2>Number Guess</h2>
+                <p>Can you guess the secret number?</p>
+                <button onclick="startGuess()" class="play-btn">Play Now</button>
+            </div>
+        </div>
+
+        <!-- Leaderboard Section -->
+        <div class="leaderboard-section">
+            <h2>🏆 Top Players</h2>
+            <div class="leaderboard">
+                <div class="leaderboard-item">
+                    <span class="rank">1.</span>
+                    <span class="player-name">Player1</span>
+                    <span class="score">1500 pts</span>
+                </div>
+                <div class="leaderboard-item">
+                    <span class="rank">2.</span>
+                    <span class="player-name">Player2</span>
+                    <span class="score">1200 pts</span>
+                </div>
+                <div class="leaderboard-item">
+                    <span class="rank">3.</span>
+                    <span class="player-name">Player3</span>
+                    <span class="score">980 pts</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Game Modals -->
+    <div id="gameModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeGame()">&times;</span>
+            <div id="gameArea"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
